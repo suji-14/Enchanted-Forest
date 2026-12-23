@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Enter the magical world of Enchanted Forest."
+    />
+    <title>Enchanted Forest</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="game" id="game">
+      <canvas
+        id="game-canvas"
+        class="game__canvas"
+        width="960"
+        height="540"
+        aria-hidden="true"
+      >
+      </canvas>
+      <div class="game__atmosphere" aria-hidden="true"></div>
+      <section class="start-screen" id="start-screen" aria-labelledby="game-title">
+        <div class="start-screen__content">
+          <p class="game__eyebrow"><span aria-hidden="true">✦</span> A magical adventure awaits <span aria-hidden="true">✦</span></p>
+          <h1 id="game-title">Enchanted <span>Forest</span></h1>
+          <p class="start-screen__description">
+            Beyond the twilight path, an ancient forest is waiting to share its
+            secrets. Follow the fireflies, discover hidden wonders, and find the
+            magic that lies within.
+          </p>
+          <button class="play-button" id="play-button" type="button">
+            <span>Begin your journey</span>
+            <span class="play-button__icon" aria-hidden="true">→</span>
+          </button>
+          <p class="start-screen__hint">A quiet little adventure awaits</p>
+        </div>
+      </section>
+      <section
+        class="start-screen start-screen--journey"
+        id="journey-screen"
+        aria-labelledby="journey-title"
+        hidden
+      >
+        <div class="start-screen__content">
+          <p class="game__eyebrow"><span aria-hidden="true">✦</span> The forest welcomes you <span aria-hidden="true">✦</span></p>
+          <h1 id="journey-title">Your journey <span>begins</span></h1>
+          <p class="start-screen__description">
+            The fireflies are lighting the way. Take a deep breath, and let the
+            enchantment lead you onward.
+          </p>
+          <button class="play-button play-button--quiet" id="back-button" type="button">
+            <span>Return to title</span>
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
